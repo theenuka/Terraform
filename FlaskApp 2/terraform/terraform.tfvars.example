@@ -1,0 +1,11 @@
+# Terraform Configuration Values
+# Copy this file to terraform.tfvars and modify as needed
+
+app_name              = "flaskapp"
+app_port              = 5000
+app_container_name    = "flask-app"
+mysql_container_name  = "mysql-db"
+mysql_root_password   = "password"
+mysql_database        = "mylistdb"
+mysql_user            = "admin"
+mysql_password        = "password"
